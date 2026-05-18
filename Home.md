@@ -37,3 +37,6 @@
 1. Открой страницу [[Projects/nuxt-tags-apollo-with-tables]]
 2. Попробуй создать новую note рядом
 3. Проверь, насколько тебе нравится писать и связывать docs таким способом
+
+
+Git test from Obsidian
