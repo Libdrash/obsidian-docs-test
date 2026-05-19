@@ -1,4 +1,4 @@
-# 🌈 ЛЮТО КРАСОЧНЫЙ OBSIDIAN PLAYGROUND 🔥
+reertert# 🌈 ЛЮТО КРАСОЧНЫЙ OBSIDIAN PLAYGROUND 🔥
 
 > **ТЕСТОВЫЙ VAULT** — *максимум цвета, минимум HTML*  
 > `markdown-first` без компромиссов 🎨

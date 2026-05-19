@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"a49a3e80bbb77d1f","x":-160,"y":-160,"width":250,"height":60,"type":"text","text":"Что я тут делаю?\n"},
+		{"id":"01ca3b3dea4ec7fe","x":-80,"y":60,"width":250,"height":60,"color":"3","type":"text","text":"Вот "},
+		{"id":"eaa96fbd8aac2987","x":560,"y":-360,"width":353,"height":400,"type":"file","file":"Снимок экрана 2026-05-19 в 15.38.03.png"}
+	],
+	"edges":[
+		{"id":"ed8a4fbb955b6d10","fromNode":"a49a3e80bbb77d1f","fromSide":"bottom","toNode":"01ca3b3dea4ec7fe","toSide":"top"},
+		{"id":"e83dcc98fecb991b","fromNode":"a49a3e80bbb77d1f","fromSide":"right","toNode":"eaa96fbd8aac2987","toSide":"left"}
+	]
+}
